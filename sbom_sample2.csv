@@ -1,0 +1,14 @@
+component_name,version,license,vulnerabilities,dependencies,dependency_count,criticality,true_label
+openssl,1.1.1,Apache-2.0,2,libssl,1,8,-1
+libssl,1.1.1,Apache-2.0,0,,0,3,1
+zlib,1.2.11,Zlib,0,,0,2,1
+curl,7.68.0,MIT,1,"openssl;zlib",2,7,-1
+libxml2,2.9.10,MIT,0,,0,2,1
+libpng,1.6.37,Libpng,0,zlib,1,2,1
+expat,2.2.9,MIT,0,,0,1,1
+libssh2,1.9.0,BSD,1,openssl,1,6,-1
+sqlite,3.31.1,Public Domain,0,,0,1,1
+libffi,3.3,MIT,0,,0,1,1
+openssl,3.0.0,Apache-2.0,5,libssl,1,10,-1
+curl,8.0.0,MIT,0,"openssl;zlib",2,5,1
+libssh2,1.10.0,BSD,2,openssl,1,9,-1
